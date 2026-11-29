@@ -1,0 +1,11 @@
+README for mbmd
+
+CONFIGURATION
+
+Before starting the service, create and adjust the configuration file:
+
+    cp /etc/mbmd/mbmd.dist.yaml /etc/mbmd/mbmd.yaml
+    vi /etc/mbmd/mbmd.yaml
+
+To start the service at boot, add mbmd to the SERVICES array
+in /etc/rc.conf

@@ -1,11 +1,11 @@
 #!/bin/sh
 #
-# /etc/rc.d/nbmd: start/stop nbmd daemon
+# /etc/rc.d/mbmd: start/stop mbmd daemon
 #
 
 SSD=/sbin/start-stop-daemon
-PROG=/usr/bin/nbmd
-OPTS="--config /etc/nbmd/nbmd.dist.yaml"
+PROG=/usr/bin/mbmd
+OPTS="run --config /etc/mbmd/mbmd.yaml"
 
 case $1 in
 start)
@@ -14,25 +14,22 @@ start)
 stop)
   $SSD --stop --retry 10 --exec $PROG
   ;;
-restart)
-  $0 stop
-  $0 start
-  ;;
-reload)
-  $0 stop
-  $0 start
+restart|reload)
+  $0 stop && $0 start
   ;;
 status)
-  $SSD --status -u $USER --name nbmd
-  case $? in
-  0) echo "$PROG is running with pid $(cat $PIDFILE)" ;;
-  1) echo "$PROG is not running but the pid file $PIDFILE exists" ;;
+  $SSD --status --exec $PROG
+  RET=$?
+  case $RET in
+  0) echo "$PROG is running" ;;
   3) echo "$PROG is not running" ;;
-  4) echo "Unable to determine the program status" ;;
+  *) echo "Unable to determine the program status" ;;
   esac
+  exit $RET
   ;;
 *)
   echo "usage: $0 [start|stop|restart|reload|status]"
+  exit 1
   ;;
 esac
 
