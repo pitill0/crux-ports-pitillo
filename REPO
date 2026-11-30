@@ -72,9 +72,9 @@ d:qmc2-mame-fe
 f:6689990df52b37e015e27fd232b0cc77:glpng/Pkgfile
 f:a2f91045b8f10a377c48a60eef223db2:glpng/.signature
 f:4523b26860b268c15f47e3b4e52f67d2:glpng/.footprint
-f:36cfd735f478f61456c1dc1a94fb8ec3:fluxtuner/Pkgfile
-f:c81a05f8df432e317b2b41de8ea8769d:fluxtuner/.signature
-f:a2e0c9e84af1c8b49868a84b91105c7c:fluxtuner/.footprint
+f:4777758ba38cf76dd70b09b2dbb980f5:fluxtuner/Pkgfile
+f:c3098815bb9446b5a23c639cdda94eba:fluxtuner/.signature
+f:d9f4d4dacddaee27d78e1124eee37492:fluxtuner/.footprint
 f:c19dc9085d16a4e9edf63b2d54fad071:x11vnc/Pkgfile
 f:e3ff6f362b9797f1c0b99f83163e609c:x11vnc/.signature
 f:fcdac8def161d07a9bf34411ac6aafc7:x11vnc/.footprint
