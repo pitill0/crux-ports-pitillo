@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/pitillo.pub
-RWQpLSJPEvsFgCYuZBoMOB7mJcgQXcx9CQy4ohg1VnEyalvGQvpiREnv8WWb6jSQ53tYnlyA8A/6EnGhtg/okK/uU2aFZBjjbQM=
-SHA256 (Pkgfile) = 03abde9a1740717a725e640bce8d8f08fb78ac934d9b957378b36d409a330ee0
+RWQpLSJPEvsFgKZEtlpao0OyAY6nGm8gVjMTNEpqDxCCmsYE+cVQmbbQBG9wALEDANcl4GSSynlHyglC64YA0skWtX7UcItAbQg=
+SHA256 (Pkgfile) = 462db27252225608f66ce62cf7f65958073a1cc5f83a8fe7ecd9e2f5e65cab0e
 SHA256 (.footprint) = d129bb48c2e021a1a93e6bdb05eef9861cd061af2fb0db8ebdd869ee41fb44da
-SHA256 (nvidia-container-toolkit-1.20.1.tar.gz) = 1c5b0f17bd3f56f3d1faa0ddaba8fa0c606fc416aeaf0ee0953265a438fab647
+SHA256 (nvidia-container-toolkit-1.20.2.tar.gz) = 0f7613dcf03b24d3e26a9456c18993e628831f346bfee00c85a1edb14171f334
