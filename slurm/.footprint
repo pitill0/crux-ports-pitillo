@@ -30,9 +30,9 @@ drwxr-xr-x	root/root	usr/include/slurm/
 drwxr-xr-x	root/root	usr/lib/
 -rw-r--r--	root/root	usr/lib/libslurm.a
 -rwxr-xr-x	root/root	usr/lib/libslurm.la
-lrwxrwxrwx	root/root	usr/lib/libslurm.so -> libslurm.so.45.0.0
-lrwxrwxrwx	root/root	usr/lib/libslurm.so.45 -> libslurm.so.45.0.0
--rwxr-xr-x	root/root	usr/lib/libslurm.so.45.0.0
+lrwxrwxrwx	root/root	usr/lib/libslurm.so -> libslurm.so.46.0.0
+lrwxrwxrwx	root/root	usr/lib/libslurm.so.46 -> libslurm.so.46.0.0
+-rwxr-xr-x	root/root	usr/lib/libslurm.so.46.0.0
 drwxr-xr-x	root/root	usr/lib/slurm/
 -rw-r--r--	root/root	usr/lib/slurm/accounting_storage_ctld_relay.a
 -rwxr-xr-x	root/root	usr/lib/slurm/accounting_storage_ctld_relay.la
@@ -94,9 +94,6 @@ drwxr-xr-x	root/root	usr/lib/slurm/
 -rw-r--r--	root/root	usr/lib/slurm/cred_none.a
 -rwxr-xr-x	root/root	usr/lib/slurm/cred_none.la
 -rwxr-xr-x	root/root	usr/lib/slurm/cred_none.so
--rw-r--r--	root/root	usr/lib/slurm/data_parser_v0_0_42.a
--rwxr-xr-x	root/root	usr/lib/slurm/data_parser_v0_0_42.la
--rwxr-xr-x	root/root	usr/lib/slurm/data_parser_v0_0_42.so
 -rw-r--r--	root/root	usr/lib/slurm/data_parser_v0_0_43.a
 -rwxr-xr-x	root/root	usr/lib/slurm/data_parser_v0_0_43.la
 -rwxr-xr-x	root/root	usr/lib/slurm/data_parser_v0_0_43.so
@@ -106,6 +103,12 @@ drwxr-xr-x	root/root	usr/lib/slurm/
 -rw-r--r--	root/root	usr/lib/slurm/data_parser_v0_0_45.a
 -rwxr-xr-x	root/root	usr/lib/slurm/data_parser_v0_0_45.la
 -rwxr-xr-x	root/root	usr/lib/slurm/data_parser_v0_0_45.so
+-rw-r--r--	root/root	usr/lib/slurm/data_parser_v0_0_46.a
+-rwxr-xr-x	root/root	usr/lib/slurm/data_parser_v0_0_46.la
+-rwxr-xr-x	root/root	usr/lib/slurm/data_parser_v0_0_46.so
+-rw-r--r--	root/root	usr/lib/slurm/gpu_amd.a
+-rwxr-xr-x	root/root	usr/lib/slurm/gpu_amd.la
+-rwxr-xr-x	root/root	usr/lib/slurm/gpu_amd.so
 -rw-r--r--	root/root	usr/lib/slurm/gpu_generic.a
 -rwxr-xr-x	root/root	usr/lib/slurm/gpu_generic.la
 -rwxr-xr-x	root/root	usr/lib/slurm/gpu_generic.so
@@ -127,6 +130,9 @@ drwxr-xr-x	root/root	usr/lib/slurm/
 -rw-r--r--	root/root	usr/lib/slurm/gres_shard.a
 -rwxr-xr-x	root/root	usr/lib/slurm/gres_shard.la
 -rwxr-xr-x	root/root	usr/lib/slurm/gres_shard.so
+-rw-r--r--	root/root	usr/lib/slurm/gres_tpu.a
+-rwxr-xr-x	root/root	usr/lib/slurm/gres_tpu.la
+-rwxr-xr-x	root/root	usr/lib/slurm/gres_tpu.so
 -rw-r--r--	root/root	usr/lib/slurm/hash_k12.a
 -rwxr-xr-x	root/root	usr/lib/slurm/hash_k12.la
 -rwxr-xr-x	root/root	usr/lib/slurm/hash_k12.so
@@ -157,6 +163,9 @@ drwxr-xr-x	root/root	usr/lib/slurm/
 -rw-r--r--	root/root	usr/lib/slurm/job_submit_throttle.a
 -rwxr-xr-x	root/root	usr/lib/slurm/job_submit_throttle.la
 -rwxr-xr-x	root/root	usr/lib/slurm/job_submit_throttle.so
+-rw-r--r--	root/root	usr/lib/slurm/job_submit_tpu.a
+-rwxr-xr-x	root/root	usr/lib/slurm/job_submit_tpu.la
+-rwxr-xr-x	root/root	usr/lib/slurm/job_submit_tpu.so
 -rw-r--r--	root/root	usr/lib/slurm/jobacct_gather_cgroup.a
 -rwxr-xr-x	root/root	usr/lib/slurm/jobacct_gather_cgroup.la
 -rwxr-xr-x	root/root	usr/lib/slurm/jobacct_gather_cgroup.so
@@ -232,6 +241,15 @@ drwxr-xr-x	root/root	usr/lib/slurm/
 -rw-r--r--	root/root	usr/lib/slurm/proctrack_pgid.a
 -rwxr-xr-x	root/root	usr/lib/slurm/proctrack_pgid.la
 -rwxr-xr-x	root/root	usr/lib/slurm/proctrack_pgid.so
+-rw-r--r--	root/root	usr/lib/slurm/relay_io_uds_json.a
+-rwxr-xr-x	root/root	usr/lib/slurm/relay_io_uds_json.la
+-rwxr-xr-x	root/root	usr/lib/slurm/relay_io_uds_json.so
+-rw-r--r--	root/root	usr/lib/slurm/runtime_none.a
+-rwxr-xr-x	root/root	usr/lib/slurm/runtime_none.la
+-rwxr-xr-x	root/root	usr/lib/slurm/runtime_none.so
+-rw-r--r--	root/root	usr/lib/slurm/runtime_oci.a
+-rwxr-xr-x	root/root	usr/lib/slurm/runtime_oci.la
+-rwxr-xr-x	root/root	usr/lib/slurm/runtime_oci.so
 -rw-r--r--	root/root	usr/lib/slurm/sched_backfill.a
 -rwxr-xr-x	root/root	usr/lib/slurm/sched_backfill.la
 -rwxr-xr-x	root/root	usr/lib/slurm/sched_backfill.so
@@ -247,9 +265,15 @@ drwxr-xr-x	root/root	usr/lib/slurm/
 -rw-r--r--	root/root	usr/lib/slurm/serializer_json.a
 -rwxr-xr-x	root/root	usr/lib/slurm/serializer_json.la
 -rwxr-xr-x	root/root	usr/lib/slurm/serializer_json.so
+-rw-r--r--	root/root	usr/lib/slurm/serializer_json_patch.a
+-rwxr-xr-x	root/root	usr/lib/slurm/serializer_json_patch.la
+-rwxr-xr-x	root/root	usr/lib/slurm/serializer_json_patch.so
 -rw-r--r--	root/root	usr/lib/slurm/serializer_url_encoded.a
 -rwxr-xr-x	root/root	usr/lib/slurm/serializer_url_encoded.la
 -rwxr-xr-x	root/root	usr/lib/slurm/serializer_url_encoded.so
+-rw-r--r--	root/root	usr/lib/slurm/serializer_xjson.a
+-rwxr-xr-x	root/root	usr/lib/slurm/serializer_xjson.la
+-rwxr-xr-x	root/root	usr/lib/slurm/serializer_xjson.so
 -rw-r--r--	root/root	usr/lib/slurm/site_factor_example.a
 -rwxr-xr-x	root/root	usr/lib/slurm/site_factor_example.la
 -rwxr-xr-x	root/root	usr/lib/slurm/site_factor_example.so
@@ -270,6 +294,9 @@ drwxr-xr-x	root/root	usr/lib/slurm/src/srun/
 -rw-r--r--	root/root	usr/lib/slurm/task_cgroup.a
 -rwxr-xr-x	root/root	usr/lib/slurm/task_cgroup.la
 -rwxr-xr-x	root/root	usr/lib/slurm/task_cgroup.so
+-rw-r--r--	root/root	usr/lib/slurm/task_resctrl.a
+-rwxr-xr-x	root/root	usr/lib/slurm/task_resctrl.la
+-rwxr-xr-x	root/root	usr/lib/slurm/task_resctrl.so
 -rw-r--r--	root/root	usr/lib/slurm/tls_none.a
 -rwxr-xr-x	root/root	usr/lib/slurm/tls_none.la
 -rwxr-xr-x	root/root	usr/lib/slurm/tls_none.so
@@ -299,10 +326,10 @@ drwxr-xr-x	root/root	usr/sbin/
 -rwxr-xr-x	root/root	usr/sbin/slurmstepd
 drwxr-xr-x	root/root	usr/share/
 drwxr-xr-x	root/root	usr/share/doc/
-drwxr-xr-x	root/root	usr/share/doc/slurm-26.05.5/
-drwxr-xr-x	root/root	usr/share/doc/slurm-26.05.5/html/
--rw-r--r--	root/root	usr/share/doc/slurm-26.05.5/html/configurator.easy.html
--rw-r--r--	root/root	usr/share/doc/slurm-26.05.5/html/configurator.html
+drwxr-xr-x	root/root	usr/share/doc/slurm-26.11.0/
+drwxr-xr-x	root/root	usr/share/doc/slurm-26.11.0/html/
+-rw-r--r--	root/root	usr/share/doc/slurm-26.11.0/html/configurator.easy.html
+-rw-r--r--	root/root	usr/share/doc/slurm-26.11.0/html/configurator.html
 drwxr-xr-x	root/root	usr/share/man/
 drwxr-xr-x	root/root	usr/share/man/man1/
 -rw-r--r--	root/root	usr/share/man/man1/sacct.1.gz
@@ -336,11 +363,13 @@ drwxr-xr-x	root/root	usr/share/man/man5/
 -rw-r--r--	root/root	usr/share/man/man5/mpi.conf.5.gz
 -rw-r--r--	root/root	usr/share/man/man5/namespace.yaml.5.gz
 -rw-r--r--	root/root	usr/share/man/man5/oci.conf.5.gz
+-rw-r--r--	root/root	usr/share/man/man5/resctrl.yaml.5.gz
 -rw-r--r--	root/root	usr/share/man/man5/resources.yaml.5.gz
 -rw-r--r--	root/root	usr/share/man/man5/slurm.conf.5.gz
 -rw-r--r--	root/root	usr/share/man/man5/slurmdbd.conf.5.gz
 -rw-r--r--	root/root	usr/share/man/man5/topology.conf.5.gz
 -rw-r--r--	root/root	usr/share/man/man5/topology.yaml.5.gz
+-rw-r--r--	root/root	usr/share/man/man5/tpu.yaml.5.gz
 drwxr-xr-x	root/root	usr/share/man/man8/
 -rw-r--r--	root/root	usr/share/man/man8/sackd.8.gz
 -rw-r--r--	root/root	usr/share/man/man8/slurmctld.8.gz
