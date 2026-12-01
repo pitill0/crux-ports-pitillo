@@ -4,7 +4,7 @@
 # Depends on: xxhash help2man gdb
 
 name=debugedit
-version=5.3
+version=5.4
 release=1
 source=(https://sourceware.org/ftp/debugedit/${version}/${name}-${version}.tar.xz
         remove-dwz.patch)
