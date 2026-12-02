@@ -157,9 +157,9 @@ f:f5053ea4f9d9ec2fac7440ca3a111019:nbd/.footprint
 f:9b63d2604e9fa18e8b3a86472f0b9b27:cscope/Pkgfile
 f:449dad161a9f1fabeee39ff50b132344:cscope/.signature
 f:d9c58b4d21f28a9c7f998838b4644869:cscope/.footprint
-f:0438f246624b83839bebf56186465899:python3-uvicorn/Pkgfile
-f:63230acdf8edc3c2bbb69b1a2739df53:python3-uvicorn/.signature
-f:ea264a977ba2c083d3117e3839a1e9ef:python3-uvicorn/.footprint
+f:8b947c8bea982e2283c93cba1dc2b40f:python3-uvicorn/Pkgfile
+f:e539c3599f98977294cc3af0a0dfa919:python3-uvicorn/.signature
+f:d642e04f2309a917b61d11e4add2cd49:python3-uvicorn/.footprint
 f:ad3dbdeac3c2247929e60c2bdf072f67:libjwt/Pkgfile
 f:df897c4d70d4674e50cc96596663b3d5:libjwt/.signature
 f:d888dd05ab7cf6fe1e987e265a288e96:libjwt/.footprint
@@ -187,9 +187,9 @@ f:29e04da2982dab15fd86f88cffc5ca32:xdialog/.footprint
 f:f778aec26d78dd9ca8edd5a0fa421363:brynse/Pkgfile
 f:4f9c2b8633c8ed30084c441d517dea25:brynse/.signature
 f:3d370443c66ee493c5183c012edd056e:brynse/.footprint
-f:8ec9e2ac8c9da4000846abb47dd84269:python3-mdit-py-plugins/Pkgfile
-f:794a093d33ae33fbccb7147bcfa09adb:python3-mdit-py-plugins/.signature
-f:532f241a856af76dcb5e87ed55ac8782:python3-mdit-py-plugins/.footprint
+f:1a730d19f167d73abb1c0b1bae7c192f:python3-mdit-py-plugins/Pkgfile
+f:5de507ecd028f1991f94a01fe8b15f28:python3-mdit-py-plugins/.signature
+f:c1e4614ca26936af552ea674e22bd13f:python3-mdit-py-plugins/.footprint
 f:8861a196761dc5e469e20ae2c91cb060:librewolf/librewolf.desktop
 f:be4a307c1ab3b6431f25b638683c1567:librewolf/Pkgfile
 f:16b0fb0e872725cc1cb04d43d8f6ea06:librewolf/.signature
