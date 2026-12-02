@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/pitillo.pub
-RWQpLSJPEvsFgJCHWQa4UbOB2S1/H2p/YgFv3j4U319ZRmE72MiokETobjCkjx88tz5t3aS4rMb2p9LDetPV6ZPF0l8lLu6XbAI=
-SHA256 (Pkgfile) = 783aa33dbabb99bcf657a6a8d716be8a05773575283d4ef94b5d84864acf6d7a
-SHA256 (.footprint) = ef06bc137697476f1ce12f51b4ef8d27f89153f091c1e6ad04f23b9b4f0ab859
-SHA256 (pymodbus-dev-3.16.1.tar.gz) = 8f5981c171280013befd382d72c0ea7faa1bbc2bb93cfb4a114aaf88403a4797
+RWQpLSJPEvsFgMtuTRXZfD8nzPiXaQNJwMyErg6d1XBOSOucIq1nHcgY6l9jtP/Mutaunf18jd4KQCqSO2q8CT4tc+Uq9KFXHQ0=
+SHA256 (Pkgfile) = ce9868fe83f62dbc17dea67b3a4c6bea870dd1bada0a3898ad9c983dcb1eb7b5
+SHA256 (.footprint) = 80fdb8dd39cb0a0017a1fbd104d49cdea7f9aa5b2af1feeeb17a087f3854db2c
+SHA256 (pymodbus-dev-3.16.2.tar.gz) = f624c9fc6d5a5ba63eb82bac2f8c7bb6049aa1ddd2b6c0a76d1c8c140ed5c97e
