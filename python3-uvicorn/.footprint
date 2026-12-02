@@ -4,13 +4,13 @@ drwxr-xr-x	root/root	usr/bin/
 drwxr-xr-x	root/root	usr/lib/
 drwxr-xr-x	root/root	usr/lib/python3.12/
 drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/
-drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/uvicorn-0.54.0.dist-info/
--rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn-0.54.0.dist-info/METADATA
--rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn-0.54.0.dist-info/RECORD
--rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn-0.54.0.dist-info/WHEEL
--rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn-0.54.0.dist-info/entry_points.txt
-drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/uvicorn-0.54.0.dist-info/licenses/
--rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn-0.54.0.dist-info/licenses/LICENSE.md
+drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/METADATA
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/RECORD
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/WHEEL
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/entry_points.txt
+drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/licenses/
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/licenses/LICENSE.md
 drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/uvicorn/
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/__init__.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/__main__.py
@@ -21,6 +21,7 @@ drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/uvicorn/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/__pycache__/_compat.cpython-312.opt-2.pyc
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/__pycache__/_subprocess.cpython-312.opt-2.pyc
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/__pycache__/_types.cpython-312.opt-2.pyc
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/__pycache__/_version.cpython-312.opt-2.pyc
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/__pycache__/config.cpython-312.opt-2.pyc
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/__pycache__/importer.cpython-312.opt-2.pyc
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/__pycache__/logging.cpython-312.opt-2.pyc
@@ -31,6 +32,7 @@ drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/uvicorn/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/_compat.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/_subprocess.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/_types.py
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/_version.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/config.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/uvicorn/importer.py
 drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/uvicorn/lifespan/
