@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/pitillo.pub
-RWQpLSJPEvsFgEWbHFdb1q9rFCn1j4DvuW3B760oWOXUkPITBXw1O2hjbLRbJnbhbFlcUKm5TSLrl+PZoz7/loNW7SdAheuFkAM=
-SHA256 (Pkgfile) = db7170df2ab6fc863069aea18a7cd47ba9c5a20a3b46ba4bd2a4c34c4e850286
-SHA256 (.footprint) = 9dfc84797a1c60408058cf20bebc6d09f665996207798c76eed55f6fc030d113
-SHA256 (check50-v3.5.0.tar.gz) = 28b92f866905c1ef126b7f4d72a3789df53c5d2979cea44a2d24f09adf68399d
+RWQpLSJPEvsFgJ/GGyjzxm16p2uD3iWal1UkznE8gekAUY135rHfP2nhBXRjFSukvbKDDzBat9JBvzTQblmKL92EyfEltCpMfAM=
+SHA256 (Pkgfile) = eec42b69c5c42dd1fd68d83537a90f8266d3df0eb1ea5dec594979d9b4f5857c
+SHA256 (.footprint) = 6030dd5d543c432a82fd5e58e93588e10c267c4dc44a74b94a7458042a8226d1
+SHA256 (check50-v3.5.1.tar.gz) = c43dec8e709c736db103fb09ea87681f0bf83269bbae9c491f80b41fd025f678

@@ -1,10 +1,10 @@
 # Description: check solutions to problems for CS50
 # URL: https://pypi.org/project/check50/
 # Maintainer: Victor Martinez, pitillo at crux-arm dot nu
-# Depends on: python3-pexpect python3-lib50 python3-jellyfish python3-termcolor
+# Depends on: python3-pexpect python3-lib50 python3-jellyfish python3-termcolor python3-jinja2 python3-requests python3-attrs python3-pyyaml python3-beautifulsoup4
 
 name=python3-check50
-version=3.5.0
+version=3.5.1
 release=1
 source=(https://github.com/cs50/check50/archive/v${version}/check50-v$version.tar.gz)
 
