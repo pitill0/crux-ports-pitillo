@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/pitillo.pub
-RWQpLSJPEvsFgFwZaDqFAVL2fDSFJpKjsvaKCzeox/fEysXWWIcVBbmv8B8Oxc6af6L01nKIAXbSiTJaN12+fa87L2QU1dTD/gA=
-SHA256 (Pkgfile) = 804e51f2b46abeb5d995d47e18d5de133d44b32791e0423b02fa9d30c608166d
-SHA256 (.footprint) = bc2885a0d9459d67274f0dafb457be3ecf0337f86a3ef3fc253e035350fa6249
-SHA256 (v1.7.3.tar.gz) = 9f6e82710a8ba75d40ba3787cf95a6c8744fb88e9b40a0fd03457235350bb9d8
+RWQpLSJPEvsFgFmMOzRkt/Gn6fr+5fJFJTA1AzT9nQQRLJO6ziS3aYIydgBNAvAF1B5+vrpRr8Yb5pKhdEg+Ac+nNNzpHW7M6wI=
+SHA256 (Pkgfile) = ce71e5ad88335162472efedddd2477ca54a432bcc1013df86c6bd9e7c10b3e62
+SHA256 (.footprint) = b453b0d832e75b441bdeabbd9ef84bd0108f9b755fc5ef7e653cb71b852a3246
+SHA256 (v1.8.0.tar.gz) = acea7fe7055f93a0bcfe0211ddcaf40aa8f2face4b0b1f55859ab5ec44310c6f
