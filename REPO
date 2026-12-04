@@ -215,9 +215,9 @@ f:dcfa9ae043db12cef2393a5fb45339b2:wf-recorder/Pkgfile
 f:ee74f22ed3997e2fae206c515fe87ca0:wf-recorder/ffmpeg-9.patch
 f:ff3f8de56f17254ed0fd0a1c69b4ab7d:wf-recorder/.signature
 f:a73c76b58ce320bdc2c96e10e6bea7e6:wf-recorder/.footprint
-f:4d8edffd15a9bbbfc7e3fe2700509c01:python3-fastapi/Pkgfile
-f:a348ab739d6a63dad13db3ed4992b4ea:python3-fastapi/.signature
-f:459c4d7337732da62c71233234889066:python3-fastapi/.footprint
+f:591005db36a34e2f10f258f9eb7694c6:python3-fastapi/Pkgfile
+f:1d9c6fbe0d63b27e8d8c153ae96ac5d1:python3-fastapi/.signature
+f:3697925110d75ecb6af3234eed7189f7:python3-fastapi/.footprint
 f:69ff34ade4bf5b98a95f8946eb7ba17f:python3-autopep8/Pkgfile
 f:4ce595b44309ed182e931ed301ae12a1:python3-autopep8/.signature
 f:b595572a49bbf0c8130516c6989a6053:python3-autopep8/.footprint
