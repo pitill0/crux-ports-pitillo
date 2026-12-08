@@ -1,6 +1,6 @@
 untrusted comment: verify with /etc/ports/pitillo.pub
-RWQpLSJPEvsFgJHEEW+Ri0F+N0m6Xs0VzzRVO4ppCcHF448BpYwNcXE9MtkI6z4Lwk3UUQWHNYyVEWmZOoIroaoOEEtNPBF1EQ4=
-SHA256 (Pkgfile) = 4661066aba30b47e9b33acc2805aba3151a2be1c1274e890df13a778a968c483
+RWQpLSJPEvsFgPdyp+MsAWlsabMpMA3yRzmIUh/nnfC/gEZbQ2Zr/kjA82EbSZNuP49gshTvE9bV1n4CbmuuoasLlC443YW+JQQ=
+SHA256 (Pkgfile) = 6d7f74729a7a975cf932ae8b8c335010cd7e9958d3b85ffd9403cd9fe8e8bf68
 SHA256 (.footprint) = 59ec3e2b558078942eb6c72017349caf8fcb4fc2af68f40d82378303ddd26c2f
 SHA256 (io.github.pitill0.Fluxtuner.desktop) = 8ba43345192ba6e473b787447bb5d19abb3b1c5243df2e75c97d0059bda34843
 SHA256 (io.github.pitill0.Fluxtuner.png) = f453dc43d285f8eab21ffdef3d317fc99ce475f78fb6d97285c58584b8a9cc1a
