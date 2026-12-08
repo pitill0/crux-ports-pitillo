@@ -72,9 +72,9 @@ d:qmc2-mame-fe
 f:6689990df52b37e015e27fd232b0cc77:glpng/Pkgfile
 f:a2f91045b8f10a377c48a60eef223db2:glpng/.signature
 f:4523b26860b268c15f47e3b4e52f67d2:glpng/.footprint
-f:793fb87f10eb70c26744a4048891da9b:fluxtuner/Pkgfile
-f:3eef68fd21b17d46a54406bfd7eea175:fluxtuner/.signature
-f:84a783b6f8429b60a1c3971b91e60b2d:fluxtuner/.footprint
+f:1ab9948314c3a79e18fe41126fba1718:fluxtuner/Pkgfile
+f:cf8e58f0b95adda369a27e5369ad8c47:fluxtuner/.signature
+f:1c68570159d2243c4a26b4764a3f0665:fluxtuner/.footprint
 f:c19dc9085d16a4e9edf63b2d54fad071:x11vnc/Pkgfile
 f:e3ff6f362b9797f1c0b99f83163e609c:x11vnc/.signature
 f:fcdac8def161d07a9bf34411ac6aafc7:x11vnc/.footprint
@@ -127,8 +127,8 @@ f:b227822cfec0a132773776c9c0c5f7da:mbmd/mbmd.service
 f:584f23329146f2443bb1f24110c448af:mbmd/.signature
 f:572d68dbf8f73b98f6a6e4e01e810ad0:mbmd/.footprint
 f:0a3c15532b64f00be77dbb5a49fc4c49:mbmd/README
-f:5a872dc3644ce1ef039b0f15e727aa56:fluxtuner-web/Pkgfile
-f:3574c3b98eb9f3bf836460796162eea5:fluxtuner-web/.signature
+f:543eabf2677cc7f0ddf933b65c341d5c:fluxtuner-web/Pkgfile
+f:f7ab5fed3b103570d4df6a442c32db08:fluxtuner-web/.signature
 f:9e1fb8120ae2c46bdda3d0835ebc6401:fluxtuner-web/.footprint
 f:9b00afdd9abe3fe0fee4502adee941fe:pd/Pkgfile
 f:86606c4a9c3a88f40d79cb618dbf9fbc:pd/.signature
@@ -259,8 +259,8 @@ f:2689ca669db1fa7dcf9aca0f9338ccb5:nikto/.footprint
 f:f024af6f7dd2ed04ff65807e0194b90d:pymodbus-dev/Pkgfile
 f:1365506a8d16f3ac0d4ce727672881dd:pymodbus-dev/.signature
 f:79220e02ce6448baf8fbfd5788d72855:pymodbus-dev/.footprint
-f:adc8c1510528361007ffa278aa0780a7:fluxtuner-gtk/Pkgfile
-f:9c683f09c8f39ee20b73f1ddb29a1c50:fluxtuner-gtk/.signature
+f:24ba190e7fdacd21ae4210cfcb578a44:fluxtuner-gtk/Pkgfile
+f:871be667527e291f8f39d297ca5e9611:fluxtuner-gtk/.signature
 f:ff9c328c903cf1e50b77bf807bfbb438:fluxtuner-gtk/.footprint
 f:8add55cae7a21475a4ac6b0cff628633:fluxtuner-gtk/README
 f:ec91a167364837c3c50ef9ff508b0bce:p5-dbi/Pkgfile
