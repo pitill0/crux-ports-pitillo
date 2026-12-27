@@ -191,8 +191,8 @@ f:ee1855a5491f371d94c59fc523639495:python3-pycodestyle/.footprint
 f:b75cc7ba28322603a939a86d5d9494f6:python3-anyio/.signature
 f:325c26af8a9a174f6485907a73729402:python3-anyio/Pkgfile
 f:6fcb081bf0983e52be587cb5c9837d0e:python3-anyio/.footprint
-f:30b15980ef2083ad1603cb705d2de27f:fluxtuner-web/.signature
-f:049063473ce8cc1a87a341c31ca9248f:fluxtuner-web/Pkgfile
+f:45c350162c21b44a0162854d5ba68a62:fluxtuner-web/.signature
+f:6055ad732967aca6296e065082d5ff24:fluxtuner-web/Pkgfile
 f:9e1fb8120ae2c46bdda3d0835ebc6401:fluxtuner-web/.footprint
 f:3695cdd72217709f0180aa67bf7d127b:sdl2_sound/.signature
 f:389ad45f3f5ac6d30bfde7bbf5c9405e:sdl2_sound/Pkgfile
@@ -207,8 +207,8 @@ f:df897c4d70d4674e50cc96596663b3d5:libjwt/.signature
 f:ad3dbdeac3c2247929e60c2bdf072f67:libjwt/Pkgfile
 f:d888dd05ab7cf6fe1e987e265a288e96:libjwt/.footprint
 f:8add55cae7a21475a4ac6b0cff628633:fluxtuner-gtk/README
-f:0178401e68a0fd5d137fa9fa79d25663:fluxtuner-gtk/.signature
-f:8ac5c394b5a4c9bac8772b0331370450:fluxtuner-gtk/Pkgfile
+f:8c1a72bcea3e2366bc865ca09edc68c1:fluxtuner-gtk/.signature
+f:83d50d727fae927c09ed67874e381b51:fluxtuner-gtk/Pkgfile
 f:ff9c328c903cf1e50b77bf807bfbb438:fluxtuner-gtk/.footprint
 f:780ee52242b855e86fe7d7c5afdb4cb0:libnvidia-container/.signature
 f:715297c2b5417393bd059ae9d54266c0:libnvidia-container/Pkgfile
@@ -237,9 +237,9 @@ f:bdf79c634ad86bc5c7ea2167a29799d8:supercollider/.footprint
 f:a2f91045b8f10a377c48a60eef223db2:glpng/.signature
 f:6689990df52b37e015e27fd232b0cc77:glpng/Pkgfile
 f:4523b26860b268c15f47e3b4e52f67d2:glpng/.footprint
-f:6a40fe71d199f1afa75e2f1ee7a0e7e2:fluxtuner/.signature
-f:947df27a488d56964fe27b4ebce8b047:fluxtuner/Pkgfile
-f:67934cd4d6500c82b4d53e932b101d21:fluxtuner/.footprint
+f:d66e2281a1f3c89563ec76db10b45325:fluxtuner/.signature
+f:e51d051f90e4e453d9211ea853e1e29d:fluxtuner/Pkgfile
+f:527b23c4db7d5705e1d2218fd4dd2107:fluxtuner/.footprint
 f:fb8ce4d9fdfbf5200c29f4a048c3a266:texi2html/.signature
 f:1f2e3353caa6897c6d4f1b75911c04d7:texi2html/Pkgfile
 f:69ba50a140af0588c7d83d94c45e77f7:texi2html/.footprint
