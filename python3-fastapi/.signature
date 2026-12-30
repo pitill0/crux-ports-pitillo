@@ -1,4 +1,5 @@
 untrusted comment: verify with /etc/ports/pitillo.pub
-RWQpLSJPEvsFgKOrlJ8YZ9qOWv8bhH21/grfQI4Lv8MA1HIq0PPeIKis8Cm6soP2t9omgv7if6R++aNyYV6XZmvPGwRh2O9ZPAk=
-SHA256 (Pkgfile) = 519d0c0f45d5c2e1f3d340d6636ee2d2798a3808d5c1d2d3ad408c65e0c21bde
-SHA256 (fastapi-0.165.0.tar.gz) = dd94d4128319c1e1d50535ab023ab698f850a4d2822f0e181747b46f4ff3c0ab
+RWQpLSJPEvsFgBbWbkGMuNxlmZroMERW0y/hAxH8BTnBiffTcaYGmXXjIgsvdZpTmm2jysW1xj1pdslaKN2wEWCeSjF3+OElNA0=
+SHA256 (Pkgfile) = f29c42e776807b56c0b239f76ffb9a4785c651a7b34e918246f5467047c8ad88
+SHA256 (.footprint) = ff2cb8fb6f64cd08a011c74ea96f397bb7cf1a4f79a6934ea04342a4a4a93739
+SHA256 (fastapi-0.170.7.tar.gz) = c11e6777b6a4ea8ce7e5b0c7d726f1a4094a6338dd8199f541639053e8f69f93
