@@ -4,7 +4,7 @@
 # Depends on: cmake python3-cffi python3-scikit-build-core
 
 name=python3-argon2-cffi-bindings
-version=26.1.0
+version=26.2.0
 release=1
 source=(https://files.pythonhosted.org/packages/source/a/argon2-cffi-bindings/argon2_cffi_bindings-${version}.tar.gz)
 
