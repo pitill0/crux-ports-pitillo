@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/pitillo.pub
-RWQpLSJPEvsFgMbdQC/rGCNtPzqyLml630lDOuoEjT6Nnc4uCS9mZQzdhyfebeBUVJVx1nXeiyrypHZqAikDddrWEyGKDONrigI=
-SHA256 (Pkgfile) = a7772042caede30749fc65d8bbbd18f57585e03abf254713eeca2183608439a4
-SHA256 (.footprint) = cec06aad161c28ab17aa5e5388ae0be695961895cd48b650506979fea6600db7
-SHA256 (mdit_py_plugins-0.7.0.tar.gz) = 26d2179227aaf4d1dc7acffe7a738cbd15cade6b5a61cff0a2cbf9fed93efede
+RWQpLSJPEvsFgIetjUBimI3FRLy7WOgDmRsQDj4aipjQvnJJ0euR7Dk6p7wJLmewvl+eJxcIyTM3a1gPbqUyb8xLNe/JeDBa8Aw=
+SHA256 (Pkgfile) = 8b239f9cab5390b6c45dd4d629abc0e19d51a697deccc16bff5903c5ee90aa89
+SHA256 (.footprint) = 4fd8a2f18d161433d06c45b4d0558a0d37fb0c2ce49737fa31bf0c52512b56a2
+SHA256 (mdit_py_plugins-0.8.0.tar.gz) = 7a6e8cfb7e01906ea60ac6d81b2375090a06e32484fcf2f6aa55dd56b00c3c26
