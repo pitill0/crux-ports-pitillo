@@ -4,7 +4,7 @@
 # Depends on: hwloc json-c libevent libjwt
 
 name=slurm
-version=26.11.0
+version=26.11.2
 release=1
 
 source=(https://download.schedmd.com/slurm/slurm-${version}.tar.bz2)
