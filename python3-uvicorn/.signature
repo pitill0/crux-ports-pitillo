@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/pitillo.pub
-RWQpLSJPEvsFgIUDfD2vv7z5P6pIUNax01/v356nfAveUs4dYahgXoDZI1eHfpMCmeQJo3oBbzQRCX7L0aG418gAtoUKJv2JUQE=
-SHA256 (Pkgfile) = 1d0edd4f388813e7d9b10b07153001b816cd418c3a27787fd82a347578e27b8a
-SHA256 (.footprint) = e0c05fe9c1ce852491dbd1a84e1d80f1b1f91df6c9259a3656f3907052e9f12a
-SHA256 (uvicorn-0.55.0.tar.gz) = b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c
+RWQpLSJPEvsFgIOO6OnHFIkT6HL9eiJ4RpSexi9HAIP7mkUGKxIMSXgrYVhGC86Q8psm4gzwz1Dyzcam9YdDb7rw4t+S/lZcjQM=
+SHA256 (Pkgfile) = d95c5c9095d68d100df3f91e03ba123caefed810dd6cf51a1df6d03ede5e5c70
+SHA256 (.footprint) = adb38108ed610d2af9aa701a363d8ef900c04b1029605ebdbc091e908c9c4c0a
+SHA256 (uvicorn-0.58.0.tar.gz) = fa388b2da85283ab6fe2d656cff2c5e067c510b10db907ef71b5903deca4c62f
