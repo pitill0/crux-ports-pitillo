@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/pitillo.pub
-RWQpLSJPEvsFgBhQlOHjsqvItiHPVbGFXI5oJVmMXbxcrNIsPVwt5bTc9oQIVrzKmpkaGuuoSjcoiUE/h6Q3QAQUWY69ZRw4Uwk=
-SHA256 (Pkgfile) = a033dad5115248a8894322cb16acb408f7fc213ffbd608adeed4b7de158855ee
+RWQpLSJPEvsFgGfIpC/1zyBQvHdKQqNLTIITdkkT4qWLvv2mG14GCQXYI61BTIEWAgrR9mJGOpE2WN/hr1Lz/PosJdGsbhPPRwg=
+SHA256 (Pkgfile) = e2243824b8289dfcb56b93d0041f7134457f7ec989353ad90f533913587a742e
 SHA256 (.footprint) = f07c477387a50fffa8966545931b4bfdb2a3fcb0e8e1136dc1d98bf10493ee0c
-SHA256 (dgop-v2.1.1.tar.gz) = 6577264abfecedd239062e61f46e838f265dd4fd9244381a28bfddc98fb2def7
+SHA256 (dgop-v2.2.2.tar.gz) = 57f44e929468b1509fdf2bf4a98b5864136397ddf067fae68c1214db975dea5a
